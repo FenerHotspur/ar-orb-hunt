@@ -40,3 +40,9 @@ Ses ve efektler kodla üretilir (ayrı dosya yok). Arayüz şimdilik OnGUI ile �
 
 - Bu proje Built-in render pipeline ile açılır, bu yüzden AR arka planı için ek bir ayar gerekmez. İleride URP'ye geçersen AR Background Renderer Feature'ı renderer'a eklemen gerekir.
 - Dosyalar Unity açılmadan yazıldı. İlk açılışta bir derleme hatası çıkarsa konsol mesajını Claude'a yapıştır, birlikte düzeltelim.
+
+## Handover documentation
+Start with **AI_HANDOVER.md**. Also: PROJECT_STATUS.md · ARCHITECTURE.md · BUILD_INSTRUCTIONS.md · TESTING.md · DEVELOPMENT_GUIDE.md · ROADMAP.md · CHANGELOG.md · CONTRIBUTING.md.
+
+Licence: all rights reserved by the owner (FenerHotspur) unless a file says otherwise. Private repository.
+
