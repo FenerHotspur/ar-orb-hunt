@@ -1,5 +1,5 @@
 # Architecture — AR Küre Avı (AR Orb Hunt)
-> Project: **AR Küre Avı (AR Orb Hunt)** · Repository: https://github.com/FenerHotspur/ar-kure-avi · Default branch: `main` · Docs written 2026-12-17 during the GitHub migration.
+> Project: **AR Küre Avı (AR Orb Hunt)** · Repository: https://github.com/FenerHotspur/ar-orb-hunt · Default branch: `main` · Docs written 2026-12-17 during the GitHub migration.
 
 ## Stack
 Unity 6000.6.9f1, Built-in render pipeline, AR Foundation + ARCore + Input System (installed by the setup menu), C#.

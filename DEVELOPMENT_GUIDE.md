@@ -1,8 +1,8 @@
 # Development guide — AR Küre Avı (AR Orb Hunt)
-> Project: **AR Küre Avı (AR Orb Hunt)** · Repository: https://github.com/FenerHotspur/ar-kure-avi · Default branch: `main` · Docs written 2026-12-17 during the GitHub migration.
+> Project: **AR Küre Avı (AR Orb Hunt)** · Repository: https://github.com/FenerHotspur/ar-orb-hunt · Default branch: `main` · Docs written 2026-12-17 during the GitHub migration.
 
 ## Workflow
-1. `git clone https://github.com/FenerHotspur/ar-kure-avi.git` and create a branch: `git checkout -b feature/<short-name>` from `main`.
+1. `git clone https://github.com/FenerHotspur/ar-orb-hunt.git` and create a branch: `git checkout -b feature/<short-name>` from `main`.
 2. Read AI_HANDOVER.md §8 before touching the listed files.
 3. Make one focused change, build (BUILD_INSTRUCTIONS.md) and test (TESTING.md).
 4. Update PROJECT_STATUS.md and CHANGELOG.md in the same branch.

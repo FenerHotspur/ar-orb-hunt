@@ -1,5 +1,5 @@
 # Contributing
-> Project: **AR Küre Avı (AR Orb Hunt)** · Repository: https://github.com/FenerHotspur/ar-kure-avi · Default branch: `main` · Docs written 2026-12-17 during the GitHub migration.
+> Project: **AR Küre Avı (AR Orb Hunt)** · Repository: https://github.com/FenerHotspur/ar-orb-hunt · Default branch: `main` · Docs written 2026-12-17 during the GitHub migration.
 
 - Branch from `main`, one topic per pull request.
 - Fill in the pull-request template: what changed, how it was tested, what was NOT tested.

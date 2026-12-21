@@ -1,6 +1,6 @@
 # AI_HANDOVER — AR Küre Avı (AR Orb Hunt)
 
-> Project: **AR Küre Avı (AR Orb Hunt)** · Repository: https://github.com/FenerHotspur/ar-kure-avi · Default branch: `main` · Docs written 2026-12-17 during the GitHub migration.
+> Project: **AR Küre Avı (AR Orb Hunt)** · Repository: https://github.com/FenerHotspur/ar-orb-hunt · Default branch: `main` · Docs written 2026-12-17 during the GitHub migration.
 
 This file is written for any AI assistant (ChatGPT, Gemini, Claude, …) or human developer taking over. It is self-contained: you do not need previous chat history.
 

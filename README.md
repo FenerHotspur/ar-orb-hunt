@@ -1,5 +1,7 @@
 # AR KÜRE AVI (prototip)
 
+**English:** AR Orb Hunt is an Android AR prototype. Look around with the phone camera and tap the coloured orbs floating in the air; rounds last 60 seconds, gold orbs give 5 points and consecutive hits build a streak bonus. Built with Unity 6000.6.9f1, AR Foundation and ARCore (C#). Setup: open the folder in Unity Hub, then use the **AR Kure Avi** menu (1 install packages, 2 Android settings + scene, 3 enable ARCore). Details in English: [AI_HANDOVER.md](AI_HANDOVER.md). The rest of this page is in Turkish.
+
 Telefon kamerasıyla çevrene bak, havada beliren renkli kürelere dokun. 60 saniyede en yüksek skoru yap.
 
 - Normal küre: 1 puan
@@ -44,5 +46,5 @@ Ses ve efektler kodla üretilir (ayrı dosya yok). Arayüz şimdilik OnGUI ile �
 ## Handover documentation
 Start with **AI_HANDOVER.md**. Also: PROJECT_STATUS.md · ARCHITECTURE.md · BUILD_INSTRUCTIONS.md · TESTING.md · DEVELOPMENT_GUIDE.md · ROADMAP.md · CHANGELOG.md · CONTRIBUTING.md.
 
-Licence: all rights reserved by the owner (FenerHotspur) unless a file says otherwise. Private repository.
+Licence: all rights reserved by the owner (FenerHotspur) unless a file says otherwise. Public repository.
 
